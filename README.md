@@ -192,3 +192,11 @@ Practiced identifying suspicious websites.
 Learned about smart contract permissions.
 
 Explored safe transaction practices on Base.
+
+8. Future Learning Goals
+
+I plan to improve my understanding of smart contract security, wallet protection, and blockchain risk management.
+
+My goal is to become a more responsible Web3 user and contribute to a safer blockchain ecosystem.
+
+Stay Secure, Protect Your Assets, and Keep Exploring Web3!
