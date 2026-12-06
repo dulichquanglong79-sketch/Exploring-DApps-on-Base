@@ -8,3 +8,15 @@ They use smart contracts to execute operations transparently and automatically.
 2. How Do DApps Work?
 
 DApps interact with blockchain networks through smart contracts. Users can connect their crypto wallets to perform transactions and access decentralized services.
+
+3. Main Features of DApps
+
+Decentralized operation.
+
+Transparent blockchain transactions.
+
+Smart contract automation.
+
+User-controlled digital assets.
+
+Open and permissionless access.
