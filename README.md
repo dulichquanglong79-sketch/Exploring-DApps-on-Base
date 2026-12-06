@@ -47,6 +47,12 @@ Explored applications built on Base.
 
 Learned how to verify transactions using blockchain explorers.
 
+7. Future Learning Goals
+
+I plan to interact with more DApps on Base, understand transaction processes, and gain practical experience with decentralized application development.
+
+Exploring Decentralization, Building Knowledge, and Growing in Web3!
+
 NFT marketplaces.
 
 Blockchain gaming applications.
