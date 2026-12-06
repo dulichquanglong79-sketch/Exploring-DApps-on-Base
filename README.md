@@ -207,3 +207,17 @@ Stay Secure, Protect Your Assets, and Keep Exploring Web3!
 A cryptocurrency transaction is the process of transferring digital assets between blockchain addresses.
 
 Every transaction is recorded on the blockchain, allowing users to verify its status and transaction history.
+
+2. Understanding ETH Transactions
+
+ETH is the native cryptocurrency of Ethereum and is also used on Base.
+
+On Base, ETH is commonly used to:
+
+Pay network transaction fees.
+
+Transfer digital assets.
+
+Interact with smart contracts.
+
+Access decentralized applications.
