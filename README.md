@@ -117,7 +117,7 @@ I plan to explore Layer 2 technologies in more detail, understand how rollups wo
 
 Learning About Layer 2, Exploring Base, and Building the Future of Web3!
 
-Exploring Blockchain Security and Wallet Protection
+**Exploring Blockchain Security and Wallet Protection**
 
 1. What Is Blockchain Security?
 
