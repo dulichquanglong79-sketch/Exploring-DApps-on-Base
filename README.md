@@ -90,3 +90,9 @@ Improved scalability.
 Better user experience.
 
 Support for decentralized applications.
+
+5. How Base Works
+
+Base uses Optimistic Rollup technology to process transactions outside the Ethereum mainnet and periodically submit transaction data to Ethereum.
+
+This approach helps reduce costs while maintaining important security connections with Ethereum.
