@@ -128,3 +128,17 @@ Blockchain security refers to the technologies and practices used to protect blo
 Security is essential in the Web3 ecosystem because users manage their own digital assets and interact directly with decentralized applications.
 
 A security mistake can result in permanent financial losses.
+
+3. Common Blockchain Security Risks
+
+Phishing websites and fraudulent links.
+
+Fake cryptocurrency projects.
+
+Malicious smart contracts.
+
+Stolen private keys and seed phrases.
+
+Unauthorized wallet permissions.
+
+Fake airdrops and suspicious transactions.
