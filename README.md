@@ -200,3 +200,10 @@ I plan to improve my understanding of smart contract security, wallet protection
 My goal is to become a more responsible Web3 user and contribute to a safer blockchain ecosystem.
 
 Stay Secure, Protect Your Assets, and Keep Exploring Web3!
+
+**Understanding Cryptocurrency Transactions on the Base Network**
+1. What Is a Cryptocurrency Transaction?
+
+A cryptocurrency transaction is the process of transferring digital assets between blockchain addresses.
+
+Every transaction is recorded on the blockchain, allowing users to verify its status and transaction history.
