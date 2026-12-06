@@ -20,3 +20,11 @@ Smart contract automation.
 User-controlled digital assets.
 
 Open and permissionless access.
+
+4. DApps in the Base Ecosystem
+
+Base is an Ethereum Layer 2 network that supports decentralized applications.
+
+Developers can build applications on Base using Ethereum-compatible tools and smart contracts.
+
+Users can interact with DApps on Base through wallets such as MetaMask.
