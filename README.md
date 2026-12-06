@@ -158,3 +158,9 @@ Avoid connecting wallets to suspicious websites.
 Revoke unnecessary smart contract permissions.
 
 Enable additional security features when available.
+
+5. MetaMask Security Practices
+
+MetaMask is a popular wallet used to interact with Ethereum and EVM-compatible networks such as Base.
+
+Users should protect their recovery phrase, verify network information, and carefully review every transaction request.
