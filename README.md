@@ -178,3 +178,17 @@ Understand transaction permissions.
 Avoid unknown tokens and suspicious NFT links.
 
 Keep enough ETH for network transaction fees.
+
+7. My Learning Activities
+
+Studied common blockchain security risks.
+
+Learned how to protect private keys.
+
+Explored MetaMask wallet security.
+
+Practiced identifying suspicious websites.
+
+Learned about smart contract permissions.
+
+Explored safe transaction practices on Base.
