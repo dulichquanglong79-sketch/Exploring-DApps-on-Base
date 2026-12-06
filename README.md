@@ -78,3 +78,15 @@ Layer 2 solutions help address these challenges by processing transactions more 
 Base is an Ethereum Layer 2 network designed to provide a faster and more affordable environment for decentralized applications.
 
 It allows developers and users to interact with blockchain applications while benefiting from Ethereum's ecosystem.
+
+4. Benefits of Layer 2
+
+Lower transaction fees.
+
+Faster transaction processing.
+
+Improved scalability.
+
+Better user experience.
+
+Support for decentralized applications.
