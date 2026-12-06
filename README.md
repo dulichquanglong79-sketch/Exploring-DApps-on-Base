@@ -142,3 +142,19 @@ Stolen private keys and seed phrases.
 Unauthorized wallet permissions.
 
 Fake airdrops and suspicious transactions.
+
+4. How to Protect a Crypto Wallet
+
+Never share your Secret Recovery Phrase.
+
+Use official websites and trusted applications.
+
+Verify wallet addresses before sending transactions.
+
+Review transaction details before signing.
+
+Avoid connecting wallets to suspicious websites.
+
+Revoke unnecessary smart contract permissions.
+
+Enable additional security features when available.
