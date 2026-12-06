@@ -243,3 +243,39 @@ View sender and receiver addresses.
 Check transferred token amounts.
 
 Confirm network fees.
+
+  5. How to Check Transactions on BaseScan
+
+BaseScan is a blockchain explorer for the Base network.
+
+Users can search for wallet addresses or transaction hashes to inspect blockchain activity.
+
+Website: https://basescan.org/
+
+6. Common Transaction Statuses
+
+Success: The transaction was successfully processed.
+
+Pending: The transaction is waiting to be processed.
+
+Failed: The transaction did not complete successfully.
+
+7. My Learning Activities
+
+Learned how cryptocurrency transactions work.
+
+Explored ETH transfers on Base.
+
+Studied USDC transactions.
+
+Learned how to identify transaction hashes.
+
+Explored BaseScan to check transaction history.
+
+Practiced verifying transaction statuses.
+
+8. Future Learning Goals
+
+I plan to improve my understanding of blockchain transactions, explore token transfers, and gain more practical experience using BaseScan.
+
+Learn, Verify, and Explore the Blockchain!
