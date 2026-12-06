@@ -116,3 +116,9 @@ Learned how to check transactions using a blockchain explorer.
 I plan to explore Layer 2 technologies in more detail, understand how rollups work, and gain practical experience building applications on Base.
 
 Learning About Layer 2, Exploring Base, and Building the Future of Web3!
+
+Exploring Blockchain Security and Wallet Protection
+
+1. What Is Blockchain Security?
+
+Blockchain security refers to the technologies and practices used to protect blockchain networks, smart contracts, transactions, and digital assets from unauthorized access and malicious activities.
