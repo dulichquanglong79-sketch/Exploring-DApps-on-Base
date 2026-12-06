@@ -35,6 +35,18 @@ Decentralized exchanges (DEXs).
 
 DeFi lending platforms.
 
+6. My Learning Activities
+
+Learned the basic concepts of decentralized applications.
+
+Explored how wallets connect to DApps.
+
+Studied smart contract interactions.
+
+Explored applications built on Base.
+
+Learned how to verify transactions using blockchain explorers.
+
 NFT marketplaces.
 
 Blockchain gaming applications.
