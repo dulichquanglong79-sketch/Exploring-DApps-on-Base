@@ -66,3 +66,9 @@ Decentralized identity services.
 Layer 2 is a technology built on top of a Layer 1 blockchain to improve transaction speed and reduce transaction costs.
 
 It helps blockchain networks handle more transactions while maintaining a connection to the security of the underlying network.
+
+2. Why Do We Need Layer 2?
+
+Ethereum is a powerful blockchain, but high network activity can increase transaction fees and slow down transactions.
+
+Layer 2 solutions help address these challenges by processing transactions more efficiently.
