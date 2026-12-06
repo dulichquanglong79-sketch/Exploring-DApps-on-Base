@@ -221,3 +221,25 @@ Transfer digital assets.
 Interact with smart contracts.
 
 Access decentralized applications.
+
+3. Understanding USDC Transactions
+
+USDC is a stablecoin designed to maintain a value close to one US dollar.
+
+On Base, users can transfer USDC between wallets and use it within supported decentralized applications.
+
+4. What Is a Transaction Hash?
+
+A transaction hash (TxHash) is a unique identifier assigned to a blockchain transaction.
+
+Users can use this identifier to:
+
+Check transaction status.
+
+Verify transaction details.
+
+View sender and receiver addresses.
+
+Check transferred token amounts.
+
+Confirm network fees.
