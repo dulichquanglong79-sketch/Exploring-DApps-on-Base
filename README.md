@@ -96,3 +96,17 @@ Support for decentralized applications.
 Base uses Optimistic Rollup technology to process transactions outside the Ethereum mainnet and periodically submit transaction data to Ethereum.
 
 This approach helps reduce costs while maintaining important security connections with Ethereum.
+
+6. My Learning Activities
+
+Studied the differences between Layer 1 and Layer 2.
+
+Explored the Ethereum scaling ecosystem.
+
+Learned about Optimistic Rollups.
+
+Connected MetaMask to Base Mainnet.
+
+Explored transactions on Base.
+
+Learned how to check transactions using a blockchain explorer.
