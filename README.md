@@ -164,3 +164,17 @@ Enable additional security features when available.
 MetaMask is a popular wallet used to interact with Ethereum and EVM-compatible networks such as Base.
 
 Users should protect their recovery phrase, verify network information, and carefully review every transaction request.
+
+6. Security on the Base Network
+
+When interacting with applications on Base, users should:
+
+Verify the official application website.
+
+Check smart contract addresses.
+
+Understand transaction permissions.
+
+Avoid unknown tokens and suspicious NFT links.
+
+Keep enough ETH for network transaction fees.
