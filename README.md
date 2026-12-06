@@ -272,8 +272,6 @@ Learned how to identify transaction hashes.
 
 Explored BaseScan to check transaction history.
 
-Practiced verifying transaction statuses.
-
 8. Future Learning Goals
 
 I plan to improve my understanding of blockchain transactions, explore token transfers, and gain more practical experience using BaseScan.
