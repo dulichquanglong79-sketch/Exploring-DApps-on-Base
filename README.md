@@ -110,3 +110,9 @@ Connected MetaMask to Base Mainnet.
 Explored transactions on Base.
 
 Learned how to check transactions using a blockchain explorer.
+
+7. Future Learning Goals
+
+I plan to explore Layer 2 technologies in more detail, understand how rollups work, and gain practical experience building applications on Base.
+
+Learning About Layer 2, Exploring Base, and Building the Future of Web3!
