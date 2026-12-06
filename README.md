@@ -72,3 +72,9 @@ It helps blockchain networks handle more transactions while maintaining a connec
 Ethereum is a powerful blockchain, but high network activity can increase transaction fees and slow down transactions.
 
 Layer 2 solutions help address these challenges by processing transactions more efficiently.
+
+3. What Is Base?
+
+Base is an Ethereum Layer 2 network designed to provide a faster and more affordable environment for decentralized applications.
+
+It allows developers and users to interact with blockchain applications while benefiting from Ethereum's ecosystem.
